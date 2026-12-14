@@ -203,4 +203,4 @@ nifty-options-alerts/
 Issues and pull requests are welcome: new patterns, broker CSV formats, backtest results and better docs. Please **don't** post live "calls", return claims or paid-tip links in issues or PRs.
 
 ## 📜 License
-[MIT](LICENSE) © Tiger developer ([@Vgauta](https://github.com/Vgauta))
+[MIT](LICENSE) © Tiger developer ([@the-tiger-dev](https://github.com/the-tiger-dev))
